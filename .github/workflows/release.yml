@@ -1,8 +1,8 @@
 name: Release
 
 on:
-  push:
-    branches: [ main ]
+  release:
+    types: [published]
 
 env:
   HUSKY: 0
@@ -11,12 +11,10 @@ jobs:
   release:
     name: Release
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
 
     permissions:
-      packages: write
-      contents: write
-      issues: read
+      contents: read
 
     steps:
       - name: Checkout
@@ -25,13 +23,12 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v3
         with:
-          node-version: 20
+          node-version: 24
 
       - name: Install Deps
         run: npm ci
 
       - name: Release
-        run: npm run release
+        run: npm publish
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}

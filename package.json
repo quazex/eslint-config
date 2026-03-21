@@ -1,41 +1,26 @@
 {
-    "name": "@quazex/eslint-config",
-    "repository": {
-        "type": "git",
-        "url": "git://github.com/quazex/eslint-config.git"
-    },
-    "description": "Custom eslint config for organization packages",
-    "version": "1.0.3",
-    "author": "Alexander Smirnov",
-    "license": "MIT",
-    "main": "index.js",
-    "engines": {
-        "node": ">= 20.x"
-    },
-    "publishConfig": {
-        "access": "public"
-    },
-    "dependencies": {
-        "@stylistic/eslint-plugin": "^2.9.0",
-        "@typescript-eslint/eslint-plugin": "^8.8.0",
-        "@typescript-eslint/parser": "^8.8.0",
-        "eslint": "^8.57.1",
-        "eslint-plugin-import": "^2.31.0",
-        "eslint-plugin-promise": "^7.2.1"
-    },
-    "devDependencies": {
-        "@semantic-release/git": "10.0.1",
-        "commitizen": "4.3.1",
-        "cz-conventional-changelog": "3.3.0",
-        "semantic-release": "24.2.3"
-    },
-    "scripts": {
-        "commit": "git-cz",
-        "release": "semantic-release"
-    },
-    "config": {
-        "commitizen": {
-            "path": "./node_modules/cz-conventional-changelog"
-        }
-    }
+  "name": "@quazex/eslint-config",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/quazex/eslint-config.git"
+  },
+  "description": "Custom eslint config for organization packages",
+  "version": "1.1.0",
+  "author": "Alexander Smirnov",
+  "license": "MIT",
+  "main": "index.js",
+  "engines": {
+    "node": ">= 24.x"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@stylistic/eslint-plugin": "5.10.0",
+    "@typescript-eslint/eslint-plugin": "8.57.1",
+    "@typescript-eslint/parser": "8.57.1",
+    "eslint": "9.39.4",
+    "eslint-plugin-import": "2.32.0",
+    "eslint-plugin-promise": "7.2.1"
+  }
 }

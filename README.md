@@ -20,23 +20,29 @@ npm install --save-dev @quazex/eslint-config
 
 Create an `.eslintrc.json` file in the root of your project and extend this configuration:
 
-```json
-{
-    "extends": "@quazex/eslint-config"
-}
+```js
+import quazexConfig from '@quazex/eslint-config'
+
+export default [
+  ...quazexConfig,
+]
 ```
 
 Overrides
 
 You can override any predefined rule in the config, for example:
 
-```json
-{
-    "extends": "@quazex/eslint-config",
-    "rules": {
-        "init-declarations": "off",
+```js
+import quazexConfig from '@quazex/eslint-config'
+
+export default [
+  ...quazexConfig,
+  {
+    rules: {
+      'init-declarations': 'off',
     }
-}
+  }
+]
 ```
 
 ## License
