@@ -76,17 +76,6 @@ export default [{
         constructors: 'no-public',
       },
     }],
-    '@typescript-eslint/naming-convention': ['error', {
-      selector: ['interface', 'typeAlias'],
-      format: ['PascalCase'],
-      custom: {
-        regex: '^T[A-Z]',
-        match: true,
-      },
-    }, {
-      selector: 'enumMember',
-      format: ['UPPER_CASE'],
-    }],
     '@typescript-eslint/parameter-properties': ['warn', {
       allow: [
         'private readonly',
@@ -132,12 +121,6 @@ export default [{
     }, {
       selector: "MethodDefinition[accessibility='private']",
       message: 'Private methods are not allowed, you need to split code',
-    }, {
-      selector: "ThrowStatement > NewExpression[callee.name='Error']",
-      message: 'You need to throw AppError instance',
-    }, {
-      selector: "CallExpression[callee.object.name='Math'][callee.property.name='random']",
-      message: 'Math.random is not allowed, use `radash.random()` instead',
     }],
     'prefer-destructuring': ['warn', {
       array: false,
