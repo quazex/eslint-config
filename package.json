@@ -5,7 +5,7 @@
     "url": "git://github.com/quazex/eslint-config.git"
   },
   "description": "Custom eslint config for organization packages",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "author": "Alexander Smirnov",
   "license": "MIT",
   "main": "index.mjs",
@@ -24,10 +24,9 @@
   },
   "dependencies": {
     "@stylistic/eslint-plugin": "5.10.0",
-    "@typescript-eslint/eslint-plugin": "8.57.1",
-    "@typescript-eslint/parser": "8.57.1",
     "eslint": "9.39.4",
     "eslint-plugin-import": "2.32.0",
-    "eslint-plugin-promise": "7.2.1"
+    "eslint-plugin-promise": "7.2.1",
+    "typescript-eslint": "8.57.1"
   }
 }
