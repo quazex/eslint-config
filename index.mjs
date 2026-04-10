@@ -2,8 +2,7 @@ import stylistic from '@stylistic/eslint-plugin'
 import importPlugin from 'eslint-plugin-import'
 import tseslint from 'typescript-eslint'
 
-export default [{
-  files: ['**/*.ts', '**/*.tsx', '**/*.js', '**/*.jsx'],
+export default {
   plugins: {
     '@stylistic': stylistic,
     '@typescript-eslint': tseslint.plugin,
@@ -130,12 +129,4 @@ export default [{
     }],
     'react-hooks/exhaustive-deps': 'off',
   },
-},
-{
-  ignores: [
-    '**/build/**',
-    '**/dist/**',
-    '**/modules/**',
-    '**/node_modules/**',
-  ],
-}]
+}
