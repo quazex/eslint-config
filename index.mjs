@@ -45,6 +45,7 @@ export default {
       beforeBlockComment: true,
       beforeLineComment: false,
     }],
+    '@stylistic/object-curly-spacing': ['error', 'always'],
     '@stylistic/quotes': ['error', 'single', {
       avoidEscape: true,
     }],
